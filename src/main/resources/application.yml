@@ -6,7 +6,7 @@ spring:
   datasource:
     url: ${DB_URL:jdbc:mysql://localhost:3306/bgapp}
     username: ${DB_USERNAME:root}
-    password: ${DB_PASSWORD:root}
+    password: ${DB_PASSWORD}
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
@@ -24,8 +24,8 @@ spring:
   mail:
     host: smtp.gmail.com
     port: 587
-    username: ${MAIL_USERNAME:961code@gmail.com}
-    password: ${MAIL_PASSWORD:zvikjtbccdozpsty}
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
     properties:
       mail:
         smtp:
@@ -70,7 +70,7 @@ resilience4j:
 app:
   security:
     jwt:
-      secret-key: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+      secret-key: ${JWT_SECRET}
       expiration: 86400000
 
 aws:
@@ -81,7 +81,7 @@ aws:
 
 finnhub:
   api:
-    key: d80f15pr01qq9ln3l7v0d80f15pr01qq9ln3l7vg
+    key: ${FINNHUB_API_KEY}
 
 option:
   pricing:

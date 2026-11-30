@@ -36,3 +36,7 @@ build/
 
 ###  Docker database data ###
 /mysql_data/
+
+### Secrets ###
+.env
+!.env.example
